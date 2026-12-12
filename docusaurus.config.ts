@@ -4,7 +4,7 @@ import type { Config } from "@docusaurus/types";
 import type * as Preset from "@docusaurus/preset-classic";
 
 const config: Config = {
-  title: "Keannu",
+  title: "Keannu Bernasol",
   favicon: "img/favicon.ico",
 
   url: "https://blog.06222001.xyz",
@@ -94,7 +94,7 @@ const config: Config = {
 
   themeConfig: {
     navbar: {
-      title: "Keannu",
+      title: "Keannu Bernasol",
       logo: {
         alt: "Keannu Logo",
         src: "img/logo.svg",
