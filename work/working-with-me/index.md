@@ -17,7 +17,7 @@ If you walk away knowing more about your own system than you did an hour ago, th
 
 If it turns out I'm the right person to build the thing, we talk about that next. If I'm not, I'll tell you and point at what I'd look for instead.
 
-# If you hire me, what will you actually own?
+# If you hire me, what will I actually own?
 The practices. Documentation that matches the system, coding standards people actually follow, runbooks someone has read this year, the ten minutes of unblocking someone at 4pm.
 
 Someone already owns the platform? Good. That's a division of labor, not a problem.
