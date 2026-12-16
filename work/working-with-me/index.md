@@ -33,7 +33,7 @@ I work the cracks. Hand me what nobody has time for and it stops being nobody's.
 
 - **AI as a critical mirror, not just a productivity lever.** I don’t just use AI to get things done; I use it to pressure-test processes, challenge my own assumptions, and find where I’m the bottleneck. Then I iterate until my personal velocity matches the velocity I expect from the tooling. The fox gave me breadth; AI turns the fox into a lion, sheer strength in velocity as a person.
 
-- **Being an candid bee people want to work with.** Every team, same role: I end up gaining trust of people around me to get things done. [Unprompted, in writing](https://www.linkedin.com/in/keannu-christian-bernasol-843464265/details/recommendations). [Still not convinced? See who gravitates.](https://www.facebook.com/share/p/1Et4q7J86z/).
+- **Being a candid bee people want to work with.** Every team, same role: I end up gaining trust of people around me to get things done. [Unprompted, in writing](https://www.linkedin.com/in/keannu-christian-bernasol-843464265/details/recommendations). Still not convinced? [See who gravitates...](https://www.facebook.com/share/p/1Et4q7J86z/)
 
 - **Cybersecurity pipelines that can't drop data**. Multi-tenant ingestion at scale, provider API integrations, retries, backpressure, cost control. I've run one that ingested tens of millions of security alerts a year from twenty-plus EDR/MDR vendors.
 
@@ -45,7 +45,7 @@ I work the cracks. Hand me what nobody has time for and it stops being nobody's.
 
 - **Not an agency**. I don't make handcrafted pallets. A factory is the right answer for those. I put quality in work, a small number of things at a time.
 
-- **Student coding work.** You’re a garden still being cultivated, not a plot I should harvest for you. If you’re a student or junior, I’ll advise free of charge: walk the rows with you, name what’s taking root and what needs pruning, and point the direction. But I won’t build what you can learn by building—the growing is the work, and it should be yours.
+- **Student coding work.** You’re a garden still being cultivated, not a plot I should harvest. If you’re a student or junior, I’ll advise free of charge: walk the rows with you, name what’s taking root and what needs pruning, and point the direction. But I won’t build what you can learn by building—the growing is the work, and it should be yours.
 
 - **Extremely small-scale work.** Don’t hire a table maker to whittle a toothpick. A quick one-off script—"web scraper in 3 days"—isn’t where my time adds value. Use AI for that, save your budget for problems that actually need an engineer.
 
