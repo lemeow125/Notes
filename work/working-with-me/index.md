@@ -4,7 +4,7 @@ sidebar_class_name: hidden
 description: Ideas in, clean details and solution out
 ---
 
-# I show you perspective
+# Perspective first. Trust follows.
 Breadth is the toolkit; depth is the velocity. I'm a generalist by trade—hand me a problem that doesn't have a clean owner yet and I'll work out what it actually is before deciding what to do about it.
 
 # The diagnosis comes first
