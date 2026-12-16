@@ -5,7 +5,7 @@ description: Ideas in, clean details and solution out
 ---
 
 # I show you perspective
-I'm a generalist by trade. Hand me a problem that doesn't have a clean owner yet and I'll work out what it actually is before deciding what to do about it.
+Breadth is the toolkit; depth is the velocity. I'm a generalist by trade—hand me a problem that doesn't have a clean owner yet and I'll work out what it actually is before deciding what to do about it.
 
 # The diagnosis comes first
 
@@ -27,29 +27,32 @@ I work the cracks. Hand me what nobody has time for and it stops being nobody's.
 
 # What I'm actually good at
 
-- **Making a messy system legible**. Monitoring, alerting, runbooks, documentation — the boring work that means the next person doesn't have to reverse-engineer your platform from logs.
+- **Making a messy system legible.** Monitoring, alerting, runbooks, documentation—the boring work that means the next person doesn't have to reverse-engineer your platform from logs. A messy system is a house with an unlabeled breaker box: every outage is a scavenger hunt. I label the breakers, draw the map, and tape it to the door.
 
-- **Breadth is what makes depth cheap.** Point me at a scope and I'll go the whole way down. Four systems, four domains, no shared stack — the patterns transfer when the tooling doesn't. A quarter to own the unfamiliar, and documentation left behind instead of dependence.
+- **Breadth makes depth cheap.** I’m no hedgehog with one hole. I’m a fox with several. Point me at a scope and I go all the way down. Four systems, four domains, no shared stack—patterns transfer when tooling doesn’t quickly enough. A quarter to own the unfamiliar. Documentation left behind, not dependence.
 
-- **Being the person people want to work with.** Every team, same role: I end up empowering the people around me. [Unprompted, in writing](https://www.linkedin.com/in/keannu-christian-bernasol-843464265/details/recommendations)
+- **AI as a critical mirror, not just a productivity lever.** I don’t just use AI to get things done; I use it to pressure-test processes, challenge my own assumptions, and find where I’m the bottleneck. Then I iterate until my personal velocity matches the velocity I expect from the tooling. The fox gave me breadth; AI turns the fox into a lion, sheer strength in velocity as a person.
+
+- **Being an candid bee people want to work with.** Every team, same role: I end up gaining trust of people around me to get things done. [Unprompted, in writing](https://www.linkedin.com/in/keannu-christian-bernasol-843464265/details/recommendations). [Still not convinced?](https://www.facebook.com/share/p/1Et4q7J86z/).
 
 - **Cybersecurity pipelines that can't drop data**. Multi-tenant ingestion at scale, provider API integrations, retries, backpressure, cost control. I've run one that ingested tens of millions of security alerts a year from twenty-plus EDR/MDR vendors.
 
-- **Incident Triage**. I've been the point of contact on a cross-team ingestion failure spanning four teams on-call. I know what that weekend feels like and what to do during it.
+- **Incident Triage**. I've been the point of contact on a cross-team ingestion failure spanning four teams on-call under pressure and criticism. I know what that weekend feels like and what to do during it.
 
-- **Azure & on-prem platforms**. Function Apps, Container Apps, docker compose, CI/CD that people trust enough to deploy on a Friday, regardless of your size.
+- **Cloud and on-prem, earned not certified.** Function Apps, Container Apps, docker compose, CI/CD people trust enough to deploy on a Friday—Azure and bare metal both, whatever your size. That's not a syllabus; it's a track record.
 
 # What I'm not
 
-- **Not an agency**. I put quality in work, a small number of things at a time.
+- **Not an agency**. I don't make handcrafted pallets. A factory is the right answer for those. I put quality in work, a small number of things at a time.
 
-- **Student Coding Work**. If you're a student or a junior, I will instead advise free-of-charge and give you direction. I will not build what you can learn out of.
+- **Student coding work.** You’re a garden still being cultivated, not a plot I should harvest for you. If you’re a student or junior, I’ll advise free of charge: walk the rows with you, name what’s taking root and what needs pruning, and point the direction. But I won’t build what you can learn by building—the growing is the work, and it should be yours.
 
-- **Extremely Small-Scale Work**. If you just need a quick, one-off script—like "write us a web scraper in 3 days"—that's not where my time adds value. You're much better off using AI for that and saving your budget for problems that actually need an engineer.
+- **Extremely small-scale work.** Don’t hire a table maker to whittle a toothpick. A quick one-off script—"web scraper in 3 days"—isn’t where my time adds value. Use AI for that, save your budget for problems that actually need an engineer.
 
 # Work
 
-I'm your average Joe when it comes to schedules—available Monday through Friday, 3 AM on-call rotations only when necessary.
+I keep ordinary hours and I'm upfront about it: Monday through Friday, with 3 AM on-call reserved for real fires—not a smoke detector that goes off because someone burnt toast. That's the deal, and it's a reliable one.
 
-- **Timezone flexibility.** Based in the Philippines, and I regularly align with UK, EU, and PH working hours without a hitch. Whether we need live overlap for pairing and triage or async handoffs, we'll make the clock work.
-- **Pacing that fits the problem.** I don't only do massive, full-time builds. If you need steady, smaller-scale progress—a few hours a week, a focused audit, or fractional help—we can negotiate a cadence that makes sense for your budget and backlog.
+- **Timezone flexibility.** Based in the Philippines, I already run on UK, EU, and PH hours as a matter of course. Think of me as a hinge rather than a night shift: when the work needs live overlap—pairing, triage, a shared screen—we overlap. When it doesn't, async handoffs keep the door swinging either way. The clock is a scheduling detail, not an obstacle.
+    
+- **Pacing that fits the problem.** I'm a dimmer switch, not an on/off. Big full-time builds are one setting; so are a few hours a week, a focused audit, or fractional help while you clear a backlog. We set the cadence to match your budget and your queue, and then I hold it.
