@@ -33,7 +33,7 @@ I work the cracks. Hand me what nobody has time for and it stops being nobody's.
 
 - **AI as a critical mirror, not just a productivity lever.** I don’t just use AI to get things done; I use it to pressure-test processes, challenge my own assumptions, and find where I’m the bottleneck. Then I iterate until my personal velocity matches the velocity I expect from the tooling. The fox gave me breadth; AI turns the fox into a lion, sheer strength in velocity as a person.
 
-- **Being a candid bee people want to work with.** Every team, same role: I end up gaining trust of people around me to get things done[unprompted, in writing](https://www.linkedin.com/in/keannu-christian-bernasol-843464265/details/recommendations). [Still not convinced? See who gravitates...](https://www.facebook.com/share/p/1Et4q7J86z/)
+- **Being a candid bee people want to work with.** Every team, same role: I end up gaining trust of people around me to get things done [unprompted, in writing](https://www.linkedin.com/in/keannu-christian-bernasol-843464265/details/recommendations). [Still not convinced? See who gravitates...](https://www.facebook.com/share/p/1Et4q7J86z/)
 
 - **Cybersecurity pipelines that can't drop data**. Multi-tenant ingestion at scale, provider API integrations, retries, backpressure, cost control. I've run one that ingested tens of millions of security alerts a year from twenty-plus EDR/MDR vendors.
 
