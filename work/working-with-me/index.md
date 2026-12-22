@@ -56,3 +56,5 @@ I keep ordinary hours and I'm upfront about it: Monday through Friday, with 3 AM
 - **Timezone flexibility.** Based in the Philippines, I already run on UK, EU, and PH hours as a matter of course. Think of me as a hinge rather than a night shift: when the work needs live overlap—pairing, triage, a shared screen—we overlap. When it doesn't, async handoffs keep the door swinging either way. The clock is a scheduling detail, not an obstacle.
     
 - **Pacing that fits the problem.** I'm a dimmer switch, not an on/off. Big full-time builds are one setting; so are a few hours a week, a focused audit, or fractional help while you clear a backlog. We set the cadence to match your budget and your queue, and then I hold it.
+
+**Rates are public.** [The bands I work in](/work/working-with-me/rates), what they include, and what they don't.
