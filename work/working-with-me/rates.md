@@ -8,8 +8,8 @@ They are high enough that I don't resent you. Low enough that you don't resent m
 
 | Position | Rate | Monthly (~40h/wk) | Annual (~40h/wk) | Notes |
 | --- | --- | --- | --- | --- |
-| Senior | $40/hour | ~$6,933 | ~$83,200 | Development work only. If it grows into leadership or architecture, I'll flag it and we re-scope |
-| Principal / Staff / Lead | $70/hour | ~$12,133 | ~$145,600 | Leadership with technical work blended. |
+| Senior | $35/hour | ~$6,067 | ~$72,800 | Development work only. If it grows into leadership or architecture, I'll flag it and we re-scope |
+| Principal / Staff / Lead | $50/hour | ~$8,667 | ~$104,000 | Leadership with technical work blended. |
 | Fractional / FTE CTO | N/A | N/A | N/A | Not yet. See below. |
 
 **Every engagement coincides with a donation** to a charity of choice — Red Cross, a pet sanctuary, whatever you and I would like it to be.
