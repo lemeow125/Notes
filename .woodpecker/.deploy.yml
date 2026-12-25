@@ -7,7 +7,6 @@ steps:
       CLOUDFLARE_API_TOKEN:
         from_secret: CLOUDFLARE_API_TOKEN
     commands:
-      - apk add git
       - npm ci --save-dev --cache /tmp/.npm --prefer-offline
       - npm run build
       - npx wrangler pages deploy "./build/" --project-name blog --branch master --commit-dirty
