@@ -21,18 +21,28 @@ export function watchForErrors(page: Page): string[] {
   const errors: string[] = [];
 
   page.on("console", (msg) => {
-    if (msg.type() === "error") errors.push(`console.error: ${msg.text()}`);
+    if (msg.type() !== "error") return;
+    const text = msg.text();
+    // The browser's own "Failed to load resource" line carries no URL and
+    // duplicates the network handlers below, which do the origin filtering.
+    if (text.startsWith("Failed to load resource")) return;
+    errors.push(`console.error: ${text}`);
   });
   page.on("pageerror", (err) => errors.push(`pageerror: ${err.message}`));
-  page.on("requestfailed", (req) => {
-    if (isSameOrigin(req.url())) {
-      errors.push(`requestfailed: ${req.url()} ${req.failure()?.errorText ?? ""}`);
-    }
-  });
+
+  // Same-origin failures are ours to fix; cross-origin ones are just noise
+  // (Cloudflare's analytics beacon, for one), but we still print them so
+  // they show up in the CI log.
+  const noteFailure = (url: string, detail: string) => {
+    if (isSameOrigin(url)) errors.push(`${detail} ${url}`);
+    else console.log(`[ignored cross-origin failure] ${detail} ${url}`);
+  };
+
+  page.on("requestfailed", (req) =>
+    noteFailure(req.url(), `requestfailed: ${req.failure()?.errorText ?? ""}`)
+  );
   page.on("response", (res) => {
-    if (res.status() >= 400 && isSameOrigin(res.url())) {
-      errors.push(`${res.status()} ${res.url()}`);
-    }
+    if (res.status() >= 400) noteFailure(res.url(), `${res.status()}`);
   });
 
   return errors;
