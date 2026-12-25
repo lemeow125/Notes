@@ -13,7 +13,7 @@ const config: Config = {
   organizationName: "lemeow125",
   projectName: "notes",
 
-  onBrokenLinks: "warn",
+  onBrokenLinks: "throw",
 
   markdown: {
     hooks: {
