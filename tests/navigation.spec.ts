@@ -3,28 +3,25 @@ import { clickByAccessibleName, expectPageSane, watchForErrors } from "./helpers
 
 // No hrefs here on purpose: the point is that a human can find and click these
 // from the landing page. Matched against the link's accessible name.
+// `steps` are clicked in order, always starting from "/" — so a deeper journey
+// is just another entry in this list, not a separate test.
 const LANDING_TARGETS = [
-  { name: "work with me", pattern: /work(ing)?\s+with\s+me/i },
-  { name: "articles", pattern: /articles/i },
-  { name: "blog", pattern: /blog/i },
-  { name: "case studies", pattern: /case\s+studies/i },
+  { name: "landing -> working with me", steps: [/work(ing)?\s+with\s+me/i] },
+  { name: "working with me -> rates", steps: [/work(ing)?\s+with\s+me/i, /rates|bands|pricing/i] },
+  { name: "landing -> articles", steps: [/articles/i] },
+  { name: "landing -> blog", steps: [/blog/i] },
+  { name: "landing -> case studies", steps: [/case\s+studies/i] },
 ];
 
 for (const target of LANDING_TARGETS) {
-  test(`landing -> ${target.name}`, async ({ page }) => {
+  test(target.name, async ({ page }) => {
     const errors = watchForErrors(page);
 
     await page.goto("/", { waitUntil: "load" });
-    await clickByAccessibleName(page, target.pattern);
+    for (const pattern of target.steps) {
+      await clickByAccessibleName(page, pattern);
+    }
     await expectPageSane(page, errors);
   });
 }
 
-test("work with me -> rates", async ({ page }) => {
-  const errors = watchForErrors(page);
-
-  await page.goto("/", { waitUntil: "load" });
-  await clickByAccessibleName(page, /work(ing)?\s+with\s+me/i);
-  await clickByAccessibleName(page, /rates|bands|pricing/i);
-  await expectPageSane(page, errors);
-});
