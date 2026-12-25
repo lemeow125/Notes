@@ -1,5 +1,6 @@
 ---
 title: "Don't let your vendor be your landlord"
+date: 2026-11-23
 slug: /dont-let-your-vendor-be-your-landlord
 ---
 

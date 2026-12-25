@@ -1,5 +1,6 @@
 ---
 title: Product quality doesn't show up on a growth dashboard
+date: 2026-12-06
 slug: /product-quality-doesnt-show-up-on-a-growth-dashboard
 ---
 I've built inside early-stage startups where nothing mattered except getting a demo live before the money ran out, and I've led platform work on bigger teams where every sprint was tied to a commercial metric. Some visible to engineering, others decided three layers out of sight.

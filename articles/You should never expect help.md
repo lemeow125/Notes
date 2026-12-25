@@ -1,5 +1,6 @@
 ---
 title: You should never expect help back
+date: 2026-12-15
 slug: /you-should-never-expect-help-back
 ---
 

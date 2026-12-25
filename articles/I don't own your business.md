@@ -1,5 +1,6 @@
 ---
 title: I don't own your business
+date: 2026-12-23
 slug: /i-dont-own-your-business
 ---
 I told a client their launch was going to be a fire 10 minutes into their description, long before I'd stepped into the actual building. I was certain. That was the first thing wrong with my read.

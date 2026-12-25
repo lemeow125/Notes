@@ -1,5 +1,6 @@
 ---
 title: Nobody Hires You in a Hallway
+date: 2026-12-14
 slug: /nobody-hires-you-in-a-hallway
 ---
 Three processes. Three withdrawals. Seven weeks.

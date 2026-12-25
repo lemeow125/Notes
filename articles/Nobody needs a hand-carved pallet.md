@@ -1,5 +1,6 @@
 ---
 title: Nobody needs a hand-carved pallet
+date: 2026-11-25
 slug: /nobody-needs-a-hand-carved-pallet
 ---
 I’ve shipped things I knew were wrong in the back of my head. Not out of laziness or some sweatshop free-for-all, just schedules and keeping food on the table when you’re on the inside. That’s part of the deal.

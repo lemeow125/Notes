@@ -1,5 +1,6 @@
 ---
 title: "I'm not your friend, I'm your vendor"
+date: 2026-11-23
 slug: /im-not-your-friend-im-your-vendor
 ---
 

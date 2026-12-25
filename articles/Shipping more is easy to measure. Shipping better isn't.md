@@ -1,5 +1,6 @@
 ---
 title: Shipping more is easy to measure. Shipping better isn't
+date: 2026-12-06
 slug: /shipping-more-is-easy-to-measure
 ---
 On bigger teams, it's always obvious which work gets measured. A visible feature on a high-profile project has a launch date, a demo, and a clear number attached to it while the load-bearing work underneath only gets noticed the day it stops working.

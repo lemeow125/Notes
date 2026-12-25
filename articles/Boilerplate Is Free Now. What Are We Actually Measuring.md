@@ -1,5 +1,6 @@
 ---
 title: Boilerplate Is Free Now. What Are We Actually Measuring?
+date: 2026-11-25
 slug: /boilerplate-is-free-now-what-are-we-actually-measuring
 ---
 I used to take pride in how fast I could wire up a service from scratch. Schemas, retries, time zone math, tests — I wore the hours like proof that I cared.
