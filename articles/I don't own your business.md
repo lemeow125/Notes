@@ -9,6 +9,8 @@ You can be right about the shape of the problem and wrong about what's holding i
 
 That's not a diagnosis. That's an engineer who mistook knowing the pattern for knowing the building.
 
+<!-- truncate -->
+
 ### What I was doing
 Ownership. It's the instinct you get hired for as an engineer — see it, name it, fix it. The trouble is the same instinct treats a diagnostic as a build prescription. An engineer who sees it broken doesn't wait to be told.
 

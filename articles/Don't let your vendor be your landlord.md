@@ -8,6 +8,8 @@ A landlord holds the keys. The lease is worthless if you can't get in the door.
 
 Four things should be in your company's name _before_ anyone writes code — not after.
 
+<!-- truncate -->
+
 #### The repository
 The git history, in your account or your org's. If it lives in a personal GitHub, you have every commit and none of the machinery — the issues, the CI, the deploy keys, the pull requests that explain why. And the next commit isn't yours.
 

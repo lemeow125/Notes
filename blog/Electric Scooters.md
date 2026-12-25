@@ -13,6 +13,8 @@ date: 2026-11-01
 
 I am personally an avid fan of electric vehicles, and so evidently one of the first things I bought with larger paychecks was an NXT Voltaris Pro S v1. We bought earlier this year, and continue to use it for errands still for family and loved ones.
 
+<!-- truncate -->
+
 ### The v2
 Naturally, upon hearing about the new NXT Voltaris Pro S v2 which had 200km of range (an upped battery from 72v 68ah to 72v 78ah), I jumped the gun and bought one.
 

@@ -12,6 +12,8 @@ While the vendor mobile and web apps for basic visibility and controls, keeping 
 
 Taking inspiration from an existing community implementation built on Django by [thefarrukh](https://github.com/thefarrukh/auxsolcloud)  (cheers bud!), I decided to engineer a lightweight, free, and open-source alternative—[Auxol Cloud FastAPI](https://github.com/lemeow125/auxsolcloud)—designed specifically for low-overhead self-hosting and seamless Home Assistant ingestion.
 
+<!-- truncate -->
+
 ## The Trade-Offs
 
 Farrukh built around a system at scale where one could add multiple inverters. I saw it from my lens at home with one.

@@ -12,6 +12,8 @@ However, as I started helping more peers, sharing guides, and solving recurring 
 
 Fast-forward a few years, and as my engineering work gained momentum, my needs evolved again. Beyond sharing quick technical guides, I needed a centralized platform to showcase deeper **case studies and engineering write-ups**—turning years of quiet execution into visible, verifiable proof of work.
 
+<!-- truncate -->
+
 ## The Trade-Offs
 
 Turning a personal note-taking habit into a public-facing engineering hub meant making an unconventional architectural bet: treating raw personal notes like production source code.

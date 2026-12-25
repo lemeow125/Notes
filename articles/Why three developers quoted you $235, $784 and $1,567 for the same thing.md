@@ -10,6 +10,8 @@ Three people, three readings of your idea, three prices. They differ because of 
 
 The gap between them isn't dishonesty. It's ambiguity.
 
+<!-- truncate -->
+
 ### What a Quote Actually is
 
 A quote isn't the price of the work. It's the price of the work _as that developer understood it_, plus a premium for everything they couldn't see that might come up later on.

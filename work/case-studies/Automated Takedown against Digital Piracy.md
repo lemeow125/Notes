@@ -11,6 +11,8 @@ date: 2024-01-15
 
 A social media management company noticed a growing problem among its creators and clients: their paid content was constantly being stolen, copied, and redistributed across the web. 
 
+<!-- truncate -->
+
 At the time (2024), fighting piracy was a slow, manual grind—staff had to hunt down stolen links, file takedown notices by hand, and manually track follow-ups. 
 
 Leadership wanted to spin up a standalone product (**SimpleDMCA**) to automate this process and sell it as a subscription service, but needed to go from zero to a reliable, revenue-generating platform in five months.

@@ -8,6 +8,8 @@ Two little piggies lived at the bottom of a hill, and one of them got very busy.
 
 The first piggy found the highest ground he could see and built a tower on it. He measured the ground with a string. He built it tall and thick, and when it was done he sat atop the step and looked out at the sea, and the sea was a long way down.
 
+<!-- truncate -->
+
 The second piggy did not build a tower. He had seen one before — a good one, measured with a longer string than his — and he had watched the water come up to its shoulder anyway. He was below it when it happened, and below is the only place you can see the whole of a tower and the water in the same look.
 
 So he built a boat. It was small, it leaked, and it took him all summer. By any measure it was a much worse thing to have than a tower.

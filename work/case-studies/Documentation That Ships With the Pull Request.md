@@ -12,6 +12,8 @@ Stale reference docs are worse than absent ones. Internal teams and enterprise c
 
 With a platform engineer mindset, I designed and shipped a documentation pipeline that used the PR as its source of truth — triggered on change, pulling the relevant source at the exact commit, matching it against the team's documentation template, and drafting each changed endpoint for a human to verify before it reached the published shelf.
 
+<!-- truncate -->
+
 ## The Trade-Offs
 
 Automating documentation is risky because fluent prose reads as accurate. A generated reference page that names the wrong parameter or omits an error code is worse than a blank page — it will be trusted, copied into client integrations, and cited in support tickets. So the pipeline was never allowed to publish. Its only output was a draft, and a human stayed on the last mile.

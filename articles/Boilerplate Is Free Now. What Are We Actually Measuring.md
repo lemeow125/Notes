@@ -11,6 +11,8 @@ It didn't kill the work. It just stripped away the hiding places.
 
 You can't hide behind volume anymore when anyone can generate three thousand lines before lunch. What's left is the part that hurts when you get it wrong:
 
+<!-- truncate -->
+
 - **The traps fluent output hides.** A model writes with the same calm confidence whether the parameter exists or not. Give it too much context and it hallucinates; give it too little and it misses the edge case that wakes you up at 3 AM.
 - **The restraint.** Adding layers and endpoints is free now. Knowing what _not_ to build—and narrowing the blast radius before a prompt ever runs—takes scar tissue a model doesn't have.
 - **The last mile.** Generating code or docs at machine speed is trivial. Reading every line with suspicion, verifying it against the diff, and standing behind what ships is still heavy.

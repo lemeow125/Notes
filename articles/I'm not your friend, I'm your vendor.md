@@ -8,6 +8,8 @@ Work is a transaction. It isn't charity, and it isn't a crime.
 
 I've had to tell myself that repeatedly. I give things away to students and there's less tension there — nobody's watching. But a transaction can never hold the trust you see when nothing is being bought. I write this to remind myself, not to convince you.
 
+<!-- truncate -->
+
 ## Why passion makes it worse
 
 If you do the work anyway, the price stops being about the work and starts being about you. Charging for something you love reads as a confession. "For the experience" is a launch pad, not a bank.

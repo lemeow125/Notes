@@ -15,6 +15,8 @@ Not about what they did. About me. Facts supported the story. The story just was
 
 I said a packed week conflicted with the six-hour test. My week was empty. I hedged, objecting to being asked things that I think are dehumanizing. Are they?
 
+<!-- truncate -->
+
 ### The Reality
 
 When you're out of work, every process you walk away from is a process that can't reject you. It's also evidence that you have standards. A better story than not getting hired.

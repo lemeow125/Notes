@@ -13,6 +13,8 @@ They wanted the scanner itself to be the intake. A document dropped into a watch
 
 It was commissioned as a thesis system and built solo — a backend platform, a role-aware web frontend, and an on-premises document pipeline that read the scans.
 
+<!-- truncate -->
+
 ## The Trade-Offs
 
 Reading a scan with a vision model beats text extraction on exactly the documents a records office handles most: letterheads, stamps, and annotations that a text layer flattens away. But a model can be wrong or unreachable, and a pipeline that stalls on a bad scan is worse than no pipeline at all. So enrichment was never allowed to be a hard dependency — when the model fails, the system falls back to conventional OCR and metadata scanning, files the document anyway, and flags it for a human.

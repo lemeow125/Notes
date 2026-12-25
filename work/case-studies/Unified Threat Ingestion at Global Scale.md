@@ -14,6 +14,8 @@ While the core system existed, it needed to both handle massive alert volumes an
 As Lead Python Developer for Platform ARM, I stepped into an active environment to scale the core ingestion engine and roll out net-new threat intelligence capabilities, supporting over 50 million annual alerts across 2,000+ enterprise customers.
 
 
+<!-- truncate -->
+
 ## The Trade-Offs
 
 Evolving a live, mission-critical security platform comes with two major risks: if you move too aggressively to integrate new vendor products and data formats, you risk breaking existing customer pipelines or exposing sensitive data (PII) in a shared environment.
