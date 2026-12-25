@@ -1,5 +1,6 @@
 ---
 title: Turning a Scanner into a Self-Indexing Archive
+slug: /turning-a-scanner-into-a-self-indexing-archive
 sidebar_class_name: hidden
 date: 2024-01-15
 ---

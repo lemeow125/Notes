@@ -7,7 +7,7 @@ import { clickByAccessibleName, expectPageSane, watchForErrors } from "./helpers
 // is just another entry in this list, not a separate test.
 const LANDING_TARGETS = [
   { name: "landing -> working with me", steps: [/work(ing)?\s+with\s+me/i] },
-  { name: "landing -> working with me -> rates", steps: [/work(ing)?\s+with\s+me/i, /rates|bands|pricing/i] },
+  { name: "landing -> working with me -> rates", steps: [/work(ing)?\s+with\s+me/i, /bands/i] },
   { name: "landing -> articles", steps: [/articles/i] },
   { name: "landing -> blog", steps: [/blog/i] },
   { name: "landing -> case studies", steps: [/case\s+studies/i] },

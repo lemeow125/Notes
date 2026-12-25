@@ -1,5 +1,6 @@
 ---
 title: Breaking through Closed-source Telemetry
+slug: /breaking-through-closed-source-telemetry
 sidebar_class_name: hidden
 date: 2026-11-20
 ---

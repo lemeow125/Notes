@@ -1,5 +1,6 @@
 ---
 title: Unified Threat Ingestion at Global Scale
+slug: /unified-threat-ingestion-at-global-scale
 sidebar_class_name: hidden
 date: 2024-10-18
 ---

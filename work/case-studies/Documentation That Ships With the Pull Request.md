@@ -1,5 +1,6 @@
 ---
 title: Documentation That Ships With the Pull Request
+slug: /documentation-that-ships-with-the-pull-request
 sidebar_class_name: hidden
 date: 2024-10-18
 ---

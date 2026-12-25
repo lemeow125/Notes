@@ -68,14 +68,23 @@ export async function expectPageSane(page: Page, errors: string[]): Promise<void
  * Navbar dropdown children are hidden until their trigger is hovered/clicked,
  * so we try direct lookup first and then poke every dropdown trigger.
  */
+// The app can still be mounting right after `load` (the dev server renders
+// client-side), so every lookup waits instead of asking once.
+const DIRECT_TIMEOUT = 5_000;
+const DROPDOWN_TIMEOUT = 1_000;
+
 async function resolveVisibleLink(page: Page, pattern: RegExp): Promise<Locator> {
-  const tryFind = async (): Promise<Locator | null> => {
+  const tryFind = async (timeout: number): Promise<Locator | null> => {
     const link = page.getByRole("link", { name: pattern }).first();
-    if ((await link.count()) > 0 && (await link.isVisible())) return link;
-    return null;
+    try {
+      await link.waitFor({ state: "visible", timeout });
+      return link;
+    } catch {
+      return null;
+    }
   };
 
-  const direct = await tryFind();
+  const direct = await tryFind(DIRECT_TIMEOUT);
   if (direct) return direct;
 
   const triggers = page.locator("nav [aria-haspopup], nav .dropdown");
@@ -86,7 +95,7 @@ async function resolveVisibleLink(page: Page, pattern: RegExp): Promise<Locator>
       const trigger = triggers.nth(i);
       if (!(await trigger.isVisible())) continue;
       await trigger[action]();
-      const found = await tryFind();
+      const found = await tryFind(DROPDOWN_TIMEOUT);
       if (found) return found;
     }
   }
@@ -105,3 +114,4 @@ export async function clickByAccessibleName(page: Page, pattern: RegExp): Promis
 
   return page.url();
 }
+

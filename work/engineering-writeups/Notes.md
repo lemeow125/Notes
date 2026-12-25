@@ -1,5 +1,6 @@
 ---
 title: Evolution of my Digital Garden
+slug: /evolution-of-my-digital-garden
 sidebar_class_name: hidden
 date: 2026-11-20
 ---

@@ -35,7 +35,7 @@ I work the cracks. Hand me what nobody has time for and it stops being nobody's.
 
 - **Being a candid bee people want to work with.** Every team, same role: I end up gaining trust of people around me to get things done [unprompted in writing](https://www.linkedin.com/in/keannu-christian-bernasol-843464265/details/recommendations). [Still not convinced? See who gravitates...](https://www.facebook.com/share/p/1Et4q7J86z/)
 
-- [**Cybersecurity pipelines that can't drop data**.](/work/case-studies/Unified%20Threat%20Ingestion%20at%20Global%20Scale) Multi-tenant ingestion at scale, provider API integrations, retries, backpressure, cost control. I've run one that ingested tens of millions of security alerts a year from twenty-plus EDR/MDR vendors.
+- [**Cybersecurity pipelines that can't drop data**.](/work/case-studies/unified-threat-ingestion-at-global-scale) Multi-tenant ingestion at scale, provider API integrations, retries, backpressure, cost control. I've run one that ingested tens of millions of security alerts a year from twenty-plus EDR/MDR vendors.
 
 - **Incident Triage**. I've been the point of contact on a cross-team ingestion failure spanning four teams on-call under pressure and criticism. I know what that weekend feels like and what to do during it.
 

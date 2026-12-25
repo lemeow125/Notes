@@ -1,5 +1,6 @@
 ---
 title: Automated Takedown against Digital Piracy
+slug: /automated-takedown-against-digital-piracy
 sidebar_class_name: hidden
 date: 2024-01-15
 ---
