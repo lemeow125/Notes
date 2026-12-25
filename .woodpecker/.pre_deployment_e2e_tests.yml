@@ -1,0 +1,24 @@
+steps:
+  - name: run playwright tests against built image
+    image: mcr.microsoft.com/playwright:v1.66.1-noble
+    environment:
+      BASE_URL: http://site
+    commands:
+      - npm ci --cache /tmp/.npm --prefer-offline
+      - node -e "const u=process.env.BASE_URL;(async()=>{for(let i=0;i<60;i++){try{if((await fetch(u)).ok)return}catch{}await new Promise(r=>setTimeout(r,3000))}console.error('site never came up');process.exit(1)})()"
+      - npx playwright test --project=chromium
+    volumes:
+      - /tmp/.npm:/tmp/.npm
+
+services:
+  site:
+    image: git.06222001.xyz/keannu125/notes:${CI_COMMIT_SHA}
+
+when:
+  - branch: master
+    event:
+      - push
+      - manual
+
+depends_on:
+  - build

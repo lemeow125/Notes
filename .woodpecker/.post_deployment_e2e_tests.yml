@@ -1,0 +1,19 @@
+steps:
+  - name: run playwright tests against deployed site
+    image: mcr.microsoft.com/playwright:v1.66.1-noble
+    environment:
+      BASE_URL: https://blog.06222001.xyz
+    commands:
+      - npm ci --cache /tmp/.npm --prefer-offline
+      - npx playwright test --project=chromium
+    volumes:
+      - /tmp/.npm:/tmp/.npm
+
+when:
+  - branch: master
+    event:
+      - push
+      - manual
+
+depends_on:
+  - deploy
